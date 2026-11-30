@@ -10,6 +10,7 @@ public class RigidBody_1 : MonoBehaviour
     {
         rb = GetComponent<Rigidbody>();
     }
+    
 
     void Start()
     {
