@@ -4,7 +4,6 @@ public class CannonBall : MonoBehaviour
 {
     public float snaga = 2000;
     Rigidbody rb;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
 
     private void Awake()
     {
@@ -14,7 +13,24 @@ public class CannonBall : MonoBehaviour
     void Start()
     {
         rb.AddForce(transform.up * snaga);
-        
+
+        Invoke("DestroyBall", 2f);
+    }
+
+    void DestroyBall()
+    {
+        Destroy(gameObject);
+    }
+
+    private void OnCollisionEnter(Collision collision)
+    {
+        if (collision.gameObject.CompareTag("Target"))
+        {
+            Destroy(collision.gameObject);
+
+            // Cancel destruction if target is hit
+            CancelInvoke("DestroyBall");
+        }
     }
 
 }
