@@ -1,22 +1,19 @@
 using UnityEngine;
-using UnityEngine.InputSystem;
 
-public class RigidBodyTop : MonoBehaviour
+public class ExerciseOne : MonoBehaviour
 {
-    Rigidbody rb;
-    public float force;
-
-
+    private Material metal;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        metal = GetComponent<MeshRenderer>().material;
+        metal.color = Color.black;
+
     }
 
     // Update is called once per frame
     void Update()
     {
-        
         
     }
 }
