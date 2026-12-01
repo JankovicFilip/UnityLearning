@@ -8,9 +8,9 @@ public class Destroy : MonoBehaviour
         if (collision.gameObject.tag == "Player")
         {
             collision.gameObject.GetComponent<ChangeScale>().ChangeScaleAndDestroy(new Vector3(0.2f,0.2f,0.2f),false);
-            if (gameObject.transform.localScale.x <= minScale.x)
+            if (collision.gameObject.transform.localScale.x <= minScale.x)
             {
-                Destroy(gameObject);
+                Destroy(collision.gameObject);
             }
         }
     }
