@@ -5,6 +5,7 @@ TagManager:
   serializedVersion: 3
   tags:
   - Plane
+  - Target
   layers:
   - Default
   - TransparentFX
