@@ -12,7 +12,7 @@ public class CannonBall : MonoBehaviour
 
     void Start()
     {
-        rb.AddForce(transform.up * snaga);
+        rb.AddForce(transform.up * snaga * Time.deltaTime);
 
         Invoke("DestroyBall", 2f);
     }

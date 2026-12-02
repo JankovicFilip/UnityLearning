@@ -5,6 +5,7 @@ public class ExcerciseOneTIme : MonoBehaviour
 {
     [SerializeField] private float timer = 1f;
     [SerializeField] private float timeDuration = 3f;
+    [SerializeField] private Color boje;
     void Update()
     {   
         timer += Time.deltaTime;

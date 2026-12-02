@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Plane
   - Target
+  - Cube
   layers:
   - Default
   - TransparentFX
