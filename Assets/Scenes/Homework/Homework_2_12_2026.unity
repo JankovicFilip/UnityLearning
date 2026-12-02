@@ -151,6 +151,10 @@ MonoBehaviour:
   metaPrefab: {fileID: 7472794449044660647, guid: 92ae1b9a01e38d545b4fdd40d1ad600a, type: 3}
   brojMeta: 3
   razmak: 6
+  zastave:
+  - USA
+  - Izrael
+  - Iran
 --- !u!4 &552541841
 Transform:
   m_ObjectHideFlags: 0
@@ -574,6 +578,8 @@ MonoBehaviour:
   left: 15
   right: 18
   rotationSpeed: 60
+  brojKugli: 6
+  vrijemeIgre: 10
 --- !u!4 &1572725172
 Transform:
   m_ObjectHideFlags: 0
