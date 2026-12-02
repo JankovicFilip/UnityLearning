@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.PlayerLoop;
 
 public class TimeOne : MonoBehaviour
@@ -18,6 +19,15 @@ public class TimeOne : MonoBehaviour
            Instantiate(prefabKocke, new Vector3(counter,counter,counter), Quaternion.identity);
            counter++;
            timer = 0;
+       }
+
+       if (Keyboard.current[Key.D].wasPressedThisFrame)
+       {
+           Time.timeScale += 1;
+       }
+       if (Keyboard.current[Key.A].wasPressedThisFrame)
+       {
+           Time.timeScale -= 1;
        }
     }
 }
