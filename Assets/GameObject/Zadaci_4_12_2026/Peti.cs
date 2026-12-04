@@ -27,23 +27,17 @@ public class Peti : MonoBehaviour
             {
             gameObject.transform.Translate(Vector3.right * speed * Time.deltaTime);
             }
-
         if (gameObject.transform.localPosition.x < -10f || gameObject.transform.localPosition.x > 10f)
         {
             gameObject.transform.localPosition = new Vector3(0,1,0);
         }
-
         if (gameObject.transform.localPosition.z < -10f || gameObject.transform.localPosition.z > 10f)
         {
             gameObject.transform.localPosition = new Vector3(0,1,0);
-
         }
     }
 }
-
-
 /* 
- * 
  * Vector3 smjer = Vector3.zero 
  * if(keyboard.current[Key.W].isPressed) smjer += Vector3.forward;    
  * 
