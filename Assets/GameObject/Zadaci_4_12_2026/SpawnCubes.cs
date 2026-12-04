@@ -1,10 +1,12 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class SpawnCubes : MonoBehaviour
 {
     [SerializeField] GameObject cubePrefab;
     Vector3 spawnPosition;
     private float timer = 1.5f;
+    private bool isPaused;
 
     void RandomSpawn()
     {
@@ -19,6 +21,15 @@ public class SpawnCubes : MonoBehaviour
         {
             RandomSpawn();
             timer = 0;
+        }
+
+        if (Keyboard.current[Key.P].wasPressedThisFrame)
+        {
+            isPaused = !isPaused;
+            Time.timeScale = isPaused ? 0 : 1;
+            GetComponent<CubesPrefabBody>().Paused();
+
+            
         }
         
     }
