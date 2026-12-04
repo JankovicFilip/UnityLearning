@@ -47,6 +47,6 @@ public class Peti : MonoBehaviour
  * Vector3 smjer = Vector3.zero 
  * if(keyboard.current[Key.W].isPressed) smjer += Vector3.forward;    
  * 
- * transform.translate(smjer * brzina * Time.deltaTime * Space.World);
+ * transform.translate(smjer * brzina * Time.deltaTime, Space.World);
  * 
 */
